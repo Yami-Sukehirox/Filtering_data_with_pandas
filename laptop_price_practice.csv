@@ -1,0 +1,101 @@
+Laptop_ID,Brand,Model,Category,Processor,RAM_GB,Storage,GPU,Screen_Size_Inches,Price_PHP,Dataset_Note
+1,ASUS,TUF Gaming F15,Gaming,Intel Core i5-12500H,16,512GB SSD,RTX 3050,15.6,45995,Synthetic practice data; not verified retail prices
+2,ASUS,ROG Zephyrus G14,Gaming,AMD Ryzen 9 7940HS,32,1TB SSD,RTX 4060,14.0,99995,Synthetic practice data; not verified retail prices
+3,ASUS,Vivobook 15,Everyday,Intel Core i5-1235U,8,512GB SSD,Integrated,15.6,32995,Synthetic practice data; not verified retail prices
+4,ASUS,Zenbook 14 OLED,Ultrabook,Intel Core i7-1360P,16,1TB SSD,Integrated,14.0,64995,Synthetic practice data; not verified retail prices
+5,Acer,Nitro 5,Gaming,Intel Core i5-12450H,16,512GB SSD,RTX 3050,15.6,42995,Synthetic practice data; not verified retail prices
+6,Acer,Predator Helios Neo 16,Gaming,Intel Core i7-13700HX,16,1TB SSD,RTX 4060,16.0,84995,Synthetic practice data; not verified retail prices
+7,Acer,Aspire 5,Everyday,Intel Core i5-1235U,8,512GB SSD,Integrated,15.6,28995,Synthetic practice data; not verified retail prices
+8,Acer,Swift Go 14,Ultrabook,Intel Core i5-13500H,16,512GB SSD,Integrated,14.0,47995,Synthetic practice data; not verified retail prices
+9,Lenovo,LOQ 15,Gaming,AMD Ryzen 5 7640HS,16,512GB SSD,RTX 4050,15.6,57995,Synthetic practice data; not verified retail prices
+10,Lenovo,Legion 5,Gaming,AMD Ryzen 7 7840HS,16,1TB SSD,RTX 4060,16.0,79995,Synthetic practice data; not verified retail prices
+11,Lenovo,IdeaPad Slim 3,Everyday,Intel Core i3-1215U,8,256GB SSD,Integrated,15.6,24995,Synthetic practice data; not verified retail prices
+12,Lenovo,ThinkPad E14,Business,Intel Core i5-1335U,16,512GB SSD,Integrated,14.0,52995,Synthetic practice data; not verified retail prices
+13,Dell,G15,Gaming,Intel Core i5-13450HX,16,512GB SSD,RTX 3050,15.6,54995,Synthetic practice data; not verified retail prices
+14,Dell,Inspiron 15,Everyday,Intel Core i5-1235U,8,512GB SSD,Integrated,15.6,34995,Synthetic practice data; not verified retail prices
+15,Dell,XPS 13,Ultrabook,Intel Core i7-1360P,16,512GB SSD,Integrated,13.4,89995,Synthetic practice data; not verified retail prices
+16,HP,Victus 15,Gaming,AMD Ryzen 5 7535HS,16,512GB SSD,RTX 4050,15.6,52995,Synthetic practice data; not verified retail prices
+17,HP,Pavilion 15,Everyday,Intel Core i5-1335U,8,512GB SSD,Integrated,15.6,37995,Synthetic practice data; not verified retail prices
+18,HP,Envy x360 14,Ultrabook,AMD Ryzen 7 7730U,16,1TB SSD,Integrated,14.0,69995,Synthetic practice data; not verified retail prices
+19,MSI,Thin GF63,Gaming,Intel Core i5-12450H,16,512GB SSD,RTX 4050,15.6,49995,Synthetic practice data; not verified retail prices
+20,MSI,Katana 15,Gaming,Intel Core i7-13620H,16,1TB SSD,RTX 4060,15.6,74995,Synthetic practice data; not verified retail prices
+21,Apple,MacBook Air M2,Ultrabook,Apple M2,8,256GB SSD,Integrated,13.6,59990,Synthetic practice data; not verified retail prices
+22,Apple,MacBook Air M3,Ultrabook,Apple M3,16,512GB SSD,Integrated,13.6,89990,Synthetic practice data; not verified retail prices
+23,Apple,MacBook Pro 14,Professional,Apple M3 Pro,18,512GB SSD,Integrated,14.2,109990,Synthetic practice data; not verified retail prices
+24,Huawei,MateBook D 15,Everyday,Intel Core i5-12450H,8,512GB SSD,Integrated,15.6,36999,Synthetic practice data; not verified retail prices
+25,Microsoft,Surface Laptop 5,Ultrabook,Intel Core i5-1235U,8,512GB SSD,Integrated,13.5,69995,Synthetic practice data; not verified retail prices
+26,ASUS,TUF Gaming F15 (Variant 2),Gaming,Intel Core i5-12500H,32,512GB SSD,RTX 3050,15.6,51514,Synthetic practice data; not verified retail prices
+27,ASUS,ROG Zephyrus G14 (Variant 2),Gaming,AMD Ryzen 9 7940HS,32,1TB SSD,RTX 4060,14.0,111994,Synthetic practice data; not verified retail prices
+28,ASUS,Vivobook 15 (Variant 2),Everyday,Intel Core i5-1235U,8,512GB SSD,Integrated,15.6,32995,Synthetic practice data; not verified retail prices
+29,ASUS,Zenbook 14 OLED (Variant 2),Ultrabook,Intel Core i7-1360P,8,1TB SSD,Integrated,14.0,57195,Synthetic practice data; not verified retail prices
+30,Acer,Nitro 5 (Variant 2),Gaming,Intel Core i5-12450H,8,512GB SSD,RTX 3050,15.6,42995,Synthetic practice data; not verified retail prices
+31,Acer,Predator Helios Neo 16 (Variant 2),Gaming,Intel Core i7-13700HX,16,1TB SSD,RTX 4060,16.0,84995,Synthetic practice data; not verified retail prices
+32,Acer,Aspire 5 (Variant 2),Everyday,Intel Core i5-1235U,16,512GB SSD,Integrated,15.6,28995,Synthetic practice data; not verified retail prices
+33,Acer,Swift Go 14 (Variant 2),Ultrabook,Intel Core i5-13500H,16,512GB SSD,Integrated,14.0,47995,Synthetic practice data; not verified retail prices
+34,Lenovo,LOQ 15 (Variant 2),Gaming,AMD Ryzen 5 7640HS,32,512GB SSD,RTX 4050,15.6,64954,Synthetic practice data; not verified retail prices
+35,Lenovo,Legion 5 (Variant 2),Gaming,AMD Ryzen 7 7840HS,32,1TB SSD,RTX 4060,16.0,89594,Synthetic practice data; not verified retail prices
+36,Lenovo,IdeaPad Slim 3 (Variant 2),Everyday,Intel Core i3-1215U,32,256GB SSD,Integrated,15.6,27994,Synthetic practice data; not verified retail prices
+37,Lenovo,ThinkPad E14 (Variant 2),Business,Intel Core i5-1335U,8,512GB SSD,Integrated,14.0,46635,Synthetic practice data; not verified retail prices
+38,Dell,G15 (Variant 2),Gaming,Intel Core i5-13450HX,8,512GB SSD,RTX 3050,15.6,48395,Synthetic practice data; not verified retail prices
+39,Dell,Inspiron 15 (Variant 2),Everyday,Intel Core i5-1235U,8,512GB SSD,Integrated,15.6,34995,Synthetic practice data; not verified retail prices
+40,Dell,XPS 13 (Variant 2),Ultrabook,Intel Core i7-1360P,16,512GB SSD,Integrated,13.4,89995,Synthetic practice data; not verified retail prices
+41,HP,Victus 15 (Variant 2),Gaming,AMD Ryzen 5 7535HS,16,512GB SSD,RTX 4050,15.6,52995,Synthetic practice data; not verified retail prices
+42,HP,Pavilion 15 (Variant 2),Everyday,Intel Core i5-1335U,16,512GB SSD,Integrated,15.6,37995,Synthetic practice data; not verified retail prices
+43,HP,Envy x360 14 (Variant 2),Ultrabook,AMD Ryzen 7 7730U,32,1TB SSD,Integrated,14.0,78394,Synthetic practice data; not verified retail prices
+44,MSI,Thin GF63 (Variant 2),Gaming,Intel Core i5-12450H,32,512GB SSD,RTX 4050,15.6,55994,Synthetic practice data; not verified retail prices
+45,MSI,Katana 15 (Variant 2),Gaming,Intel Core i7-13620H,32,1TB SSD,RTX 4060,15.6,83994,Synthetic practice data; not verified retail prices
+46,Apple,MacBook Air M2 (Variant 2),Ultrabook,Apple M2,8,256GB SSD,Integrated,13.6,52791,Synthetic practice data; not verified retail prices
+47,Apple,MacBook Air M3 (Variant 2),Ultrabook,Apple M3,8,512GB SSD,Integrated,13.6,79191,Synthetic practice data; not verified retail prices
+48,Apple,MacBook Pro 14 (Variant 2),Professional,Apple M3 Pro,8,512GB SSD,Integrated,14.2,96791,Synthetic practice data; not verified retail prices
+49,Huawei,MateBook D 15 (Variant 2),Everyday,Intel Core i5-12450H,16,512GB SSD,Integrated,15.6,36999,Synthetic practice data; not verified retail prices
+50,Microsoft,Surface Laptop 5 (Variant 2),Ultrabook,Intel Core i5-1235U,16,512GB SSD,Integrated,13.5,69995,Synthetic practice data; not verified retail prices
+51,ASUS,TUF Gaming F15 (Variant 3),Gaming,Intel Core i5-12500H,16,512GB SSD,RTX 3050,15.6,45995,Synthetic practice data; not verified retail prices
+52,ASUS,ROG Zephyrus G14 (Variant 3),Gaming,AMD Ryzen 9 7940HS,32,1TB SSD,RTX 4060,14.0,111994,Synthetic practice data; not verified retail prices
+53,ASUS,Vivobook 15 (Variant 3),Everyday,Intel Core i5-1235U,32,512GB SSD,Integrated,15.6,36954,Synthetic practice data; not verified retail prices
+54,ASUS,Zenbook 14 OLED (Variant 3),Ultrabook,Intel Core i7-1360P,32,1TB SSD,Integrated,14.0,72794,Synthetic practice data; not verified retail prices
+55,Acer,Nitro 5 (Variant 3),Gaming,Intel Core i5-12450H,8,512GB SSD,RTX 3050,15.6,42995,Synthetic practice data; not verified retail prices
+56,Acer,Predator Helios Neo 16 (Variant 3),Gaming,Intel Core i7-13700HX,8,1TB SSD,RTX 4060,16.0,74795,Synthetic practice data; not verified retail prices
+57,Acer,Aspire 5 (Variant 3),Everyday,Intel Core i5-1235U,8,512GB SSD,Integrated,15.6,28995,Synthetic practice data; not verified retail prices
+58,Acer,Swift Go 14 (Variant 3),Ultrabook,Intel Core i5-13500H,16,512GB SSD,Integrated,14.0,47995,Synthetic practice data; not verified retail prices
+59,Lenovo,LOQ 15 (Variant 3),Gaming,AMD Ryzen 5 7640HS,16,512GB SSD,RTX 4050,15.6,57995,Synthetic practice data; not verified retail prices
+60,Lenovo,Legion 5 (Variant 3),Gaming,AMD Ryzen 7 7840HS,16,1TB SSD,RTX 4060,16.0,79995,Synthetic practice data; not verified retail prices
+61,Lenovo,IdeaPad Slim 3 (Variant 3),Everyday,Intel Core i3-1215U,32,256GB SSD,Integrated,15.6,27994,Synthetic practice data; not verified retail prices
+62,Lenovo,ThinkPad E14 (Variant 3),Business,Intel Core i5-1335U,32,512GB SSD,Integrated,14.0,59354,Synthetic practice data; not verified retail prices
+63,Dell,G15 (Variant 3),Gaming,Intel Core i5-13450HX,32,512GB SSD,RTX 3050,15.6,61594,Synthetic practice data; not verified retail prices
+64,Dell,Inspiron 15 (Variant 3),Everyday,Intel Core i5-1235U,8,512GB SSD,Integrated,15.6,34995,Synthetic practice data; not verified retail prices
+65,Dell,XPS 13 (Variant 3),Ultrabook,Intel Core i7-1360P,8,512GB SSD,Integrated,13.4,79195,Synthetic practice data; not verified retail prices
+66,HP,Victus 15 (Variant 3),Gaming,AMD Ryzen 5 7535HS,8,512GB SSD,RTX 4050,15.6,46635,Synthetic practice data; not verified retail prices
+67,HP,Pavilion 15 (Variant 3),Everyday,Intel Core i5-1335U,16,512GB SSD,Integrated,15.6,37995,Synthetic practice data; not verified retail prices
+68,HP,Envy x360 14 (Variant 3),Ultrabook,AMD Ryzen 7 7730U,16,1TB SSD,Integrated,14.0,69995,Synthetic practice data; not verified retail prices
+69,MSI,Thin GF63 (Variant 3),Gaming,Intel Core i5-12450H,16,512GB SSD,RTX 4050,15.6,49995,Synthetic practice data; not verified retail prices
+70,MSI,Katana 15 (Variant 3),Gaming,Intel Core i7-13620H,32,1TB SSD,RTX 4060,15.6,83994,Synthetic practice data; not verified retail prices
+71,Apple,MacBook Air M2 (Variant 3),Ultrabook,Apple M2,32,256GB SSD,Integrated,13.6,67188,Synthetic practice data; not verified retail prices
+72,Apple,MacBook Air M3 (Variant 3),Ultrabook,Apple M3,32,512GB SSD,Integrated,13.6,100788,Synthetic practice data; not verified retail prices
+73,Apple,MacBook Pro 14 (Variant 3),Professional,Apple M3 Pro,8,512GB SSD,Integrated,14.2,96791,Synthetic practice data; not verified retail prices
+74,Huawei,MateBook D 15 (Variant 3),Everyday,Intel Core i5-12450H,8,512GB SSD,Integrated,15.6,36999,Synthetic practice data; not verified retail prices
+75,Microsoft,Surface Laptop 5 (Variant 3),Ultrabook,Intel Core i5-1235U,8,512GB SSD,Integrated,13.5,61595,Synthetic practice data; not verified retail prices
+76,ASUS,TUF Gaming F15 (Variant 4),Gaming,Intel Core i5-12500H,16,512GB SSD,RTX 3050,15.6,45995,Synthetic practice data; not verified retail prices
+77,ASUS,ROG Zephyrus G14 (Variant 4),Gaming,AMD Ryzen 9 7940HS,16,1TB SSD,RTX 4060,14.0,99995,Synthetic practice data; not verified retail prices
+78,ASUS,Vivobook 15 (Variant 4),Everyday,Intel Core i5-1235U,16,512GB SSD,Integrated,15.6,32995,Synthetic practice data; not verified retail prices
+79,ASUS,Zenbook 14 OLED (Variant 4),Ultrabook,Intel Core i7-1360P,32,1TB SSD,Integrated,14.0,72794,Synthetic practice data; not verified retail prices
+80,Acer,Nitro 5 (Variant 4),Gaming,Intel Core i5-12450H,32,512GB SSD,RTX 3050,15.6,48154,Synthetic practice data; not verified retail prices
+81,Acer,Predator Helios Neo 16 (Variant 4),Gaming,Intel Core i7-13700HX,32,1TB SSD,RTX 4060,16.0,95194,Synthetic practice data; not verified retail prices
+82,Acer,Aspire 5 (Variant 4),Everyday,Intel Core i5-1235U,8,512GB SSD,Integrated,15.6,28995,Synthetic practice data; not verified retail prices
+83,Acer,Swift Go 14 (Variant 4),Ultrabook,Intel Core i5-13500H,8,512GB SSD,Integrated,14.0,47995,Synthetic practice data; not verified retail prices
+84,Lenovo,LOQ 15 (Variant 4),Gaming,AMD Ryzen 5 7640HS,8,512GB SSD,RTX 4050,15.6,51035,Synthetic practice data; not verified retail prices
+85,Lenovo,Legion 5 (Variant 4),Gaming,AMD Ryzen 7 7840HS,16,1TB SSD,RTX 4060,16.0,79995,Synthetic practice data; not verified retail prices
+86,Lenovo,IdeaPad Slim 3 (Variant 4),Everyday,Intel Core i3-1215U,16,256GB SSD,Integrated,15.6,24995,Synthetic practice data; not verified retail prices
+87,Lenovo,ThinkPad E14 (Variant 4),Business,Intel Core i5-1335U,16,512GB SSD,Integrated,14.0,52995,Synthetic practice data; not verified retail prices
+88,Dell,G15 (Variant 4),Gaming,Intel Core i5-13450HX,32,512GB SSD,RTX 3050,15.6,61594,Synthetic practice data; not verified retail prices
+89,Dell,Inspiron 15 (Variant 4),Everyday,Intel Core i5-1235U,32,512GB SSD,Integrated,15.6,39194,Synthetic practice data; not verified retail prices
+90,Dell,XPS 13 (Variant 4),Ultrabook,Intel Core i7-1360P,32,512GB SSD,Integrated,13.4,100794,Synthetic practice data; not verified retail prices
+91,HP,Victus 15 (Variant 4),Gaming,AMD Ryzen 5 7535HS,8,512GB SSD,RTX 4050,15.6,46635,Synthetic practice data; not verified retail prices
+92,HP,Pavilion 15 (Variant 4),Everyday,Intel Core i5-1335U,8,512GB SSD,Integrated,15.6,37995,Synthetic practice data; not verified retail prices
+93,HP,Envy x360 14 (Variant 4),Ultrabook,AMD Ryzen 7 7730U,8,1TB SSD,Integrated,14.0,61595,Synthetic practice data; not verified retail prices
+94,MSI,Thin GF63 (Variant 4),Gaming,Intel Core i5-12450H,16,512GB SSD,RTX 4050,15.6,49995,Synthetic practice data; not verified retail prices
+95,MSI,Katana 15 (Variant 4),Gaming,Intel Core i7-13620H,16,1TB SSD,RTX 4060,15.6,74995,Synthetic practice data; not verified retail prices
+96,Apple,MacBook Air M2 (Variant 4),Ultrabook,Apple M2,16,256GB SSD,Integrated,13.6,59990,Synthetic practice data; not verified retail prices
+97,Apple,MacBook Air M3 (Variant 4),Ultrabook,Apple M3,32,512GB SSD,Integrated,13.6,100788,Synthetic practice data; not verified retail prices
+98,Apple,MacBook Pro 14 (Variant 4),Professional,Apple M3 Pro,32,512GB SSD,Integrated,14.2,123188,Synthetic practice data; not verified retail prices
+99,Huawei,MateBook D 15 (Variant 4),Everyday,Intel Core i5-12450H,32,512GB SSD,Integrated,15.6,41438,Synthetic practice data; not verified retail prices
+100,Microsoft,Surface Laptop 5 (Variant 4),Ultrabook,Intel Core i5-1235U,8,512GB SSD,Integrated,13.5,61595,Synthetic practice data; not verified retail prices
