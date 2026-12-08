@@ -1,0 +1,401 @@
+sofifa_id,player_url,short_name,long_name,age,dob,height_cm,weight_kg,nationality,club_name,overall,potential,preferred_foot,player_positions
+100000,https://example.com/player/100000,A. Silva,Alex Silva,18,1985-01-01,165,58,Brazil,FC Barcelona,55,55,Right,ST
+100001,https://example.com/player/100001,A. Santos,Alex Santos,25,1986-02-02,168,60,Argentina,Real Madrid,68,73,Left,LW
+100002,https://example.com/player/100002,A. Garcia,Alex Garcia,32,1987-03-03,171,62,France,Manchester City,81,91,Right,RW
+100003,https://example.com/player/100003,A. Lopez,Alex Lopez,20,1988-04-04,174,64,Germany,Liverpool,94,94,Left,CAM
+100004,https://example.com/player/100004,A. Martin,Alex Martin,27,1989-05-05,177,66,Spain,Arsenal,64,69,Right,CM
+100005,https://example.com/player/100005,A. Brown,Alex Brown,34,1990-06-06,180,68,England,Chelsea,77,87,Left,CDM
+100006,https://example.com/player/100006,A. Wilson,Alex Wilson,22,1991-07-07,183,70,Portugal,Manchester United,90,90,Right,CB
+100007,https://example.com/player/100007,A. Anderson,Alex Anderson,29,1992-08-08,186,72,Netherlands,Bayern Munich,60,65,Left,LB
+100008,https://example.com/player/100008,A. Muller,Alex Muller,36,1993-09-09,189,74,Italy,Borussia Dortmund,73,83,Right,RB
+100009,https://example.com/player/100009,A. Schmidt,Alex Schmidt,24,1994-10-10,192,76,Belgium,Paris Saint-Germain,86,86,Left,GK
+100010,https://example.com/player/100010,A. Rossi,Alex Rossi,31,1995-11-11,195,78,Croatia,Juventus,56,61,Right,ST
+100011,https://example.com/player/100011,A. Costa,Alex Costa,19,1996-12-12,167,80,Japan,Inter,69,79,Left,LW
+100012,https://example.com/player/100012,A. Fernandez,Alex Fernandez,26,1997-01-13,170,82,South Korea,AC Milan,82,82,Right,RW
+100013,https://example.com/player/100013,A. Gonzalez,Alex Gonzalez,33,1998-02-14,173,84,Nigeria,Atletico Madrid,95,99,Left,CAM
+100014,https://example.com/player/100014,A. Moreau,Alex Moreau,21,1999-03-15,176,86,Senegal,Ajax,65,75,Right,CM
+100015,https://example.com/player/100015,A. Dubois,Alex Dubois,28,2000-04-16,179,88,Ghana,Benfica,78,78,Left,CDM
+100016,https://example.com/player/100016,A. Kovac,Alex Kovac,35,2001-05-17,182,90,Mexico,Porto,91,96,Right,CB
+100017,https://example.com/player/100017,A. Petrov,Alex Petrov,23,2002-06-18,185,92,USA,Tottenham Hotspur,61,71,Left,LB
+100018,https://example.com/player/100018,A. Nielsen,Alex Nielsen,30,2003-07-19,188,94,Canada,Napoli,74,74,Right,RB
+100019,https://example.com/player/100019,A. Andersson,Alex Andersson,18,2004-08-20,191,96,Australia,RB Leipzig,87,92,Left,GK
+100020,https://example.com/player/100020,A. Popescu,Alex Popescu,25,1985-09-21,194,59,Brazil,FC Barcelona,57,67,Right,ST
+100021,https://example.com/player/100021,A. Novak,Alex Novak,32,1986-10-22,166,61,Argentina,Real Madrid,70,70,Left,LW
+100022,https://example.com/player/100022,A. Kim,Alex Kim,20,1987-11-23,169,63,France,Manchester City,83,88,Right,RW
+100023,https://example.com/player/100023,A. Tanaka,Alex Tanaka,27,1988-12-24,172,65,Germany,Liverpool,96,99,Left,CAM
+100024,https://example.com/player/100024,A. Diallo,Alex Diallo,34,1989-01-25,175,67,Spain,Arsenal,66,66,Right,CM
+100025,https://example.com/player/100025,A. Mensah,Alex Mensah,22,1990-02-26,178,69,England,Chelsea,79,84,Left,CDM
+100026,https://example.com/player/100026,A. Okafor,Alex Okafor,29,1991-03-27,181,71,Portugal,Manchester United,92,99,Right,CB
+100027,https://example.com/player/100027,A. Khan,Alex Khan,36,1992-04-01,184,73,Netherlands,Bayern Munich,62,62,Left,LB
+100028,https://example.com/player/100028,A. Murphy,Alex Murphy,24,1993-05-02,187,75,Italy,Borussia Dortmund,75,80,Right,RB
+100029,https://example.com/player/100029,A. Bennett,Alex Bennett,31,1994-06-03,190,77,Belgium,Paris Saint-Germain,88,98,Left,GK
+100030,https://example.com/player/100030,D. Silva,Daniel Silva,19,1995-07-04,193,79,Croatia,Juventus,58,58,Right,ST
+100031,https://example.com/player/100031,D. Santos,Daniel Santos,26,1996-08-05,165,81,Japan,Inter,71,76,Left,LW
+100032,https://example.com/player/100032,D. Garcia,Daniel Garcia,33,1997-09-06,168,83,South Korea,AC Milan,84,94,Right,RW
+100033,https://example.com/player/100033,D. Lopez,Daniel Lopez,21,1998-10-07,171,85,Nigeria,Atletico Madrid,97,97,Left,CAM
+100034,https://example.com/player/100034,D. Martin,Daniel Martin,28,1999-11-08,174,87,Senegal,Ajax,67,72,Right,CM
+100035,https://example.com/player/100035,D. Brown,Daniel Brown,35,2000-12-09,177,89,Ghana,Benfica,80,90,Left,CDM
+100036,https://example.com/player/100036,D. Wilson,Daniel Wilson,23,2001-01-10,180,91,Mexico,Porto,93,93,Right,CB
+100037,https://example.com/player/100037,D. Anderson,Daniel Anderson,30,2002-02-11,183,93,USA,Tottenham Hotspur,63,68,Left,LB
+100038,https://example.com/player/100038,D. Muller,Daniel Muller,18,2003-03-12,186,95,Canada,Napoli,76,86,Right,RB
+100039,https://example.com/player/100039,D. Schmidt,Daniel Schmidt,25,2004-04-13,189,58,Australia,RB Leipzig,89,89,Left,GK
+100040,https://example.com/player/100040,D. Rossi,Daniel Rossi,32,1985-05-14,192,60,Brazil,FC Barcelona,59,64,Right,ST
+100041,https://example.com/player/100041,D. Costa,Daniel Costa,20,1986-06-15,195,62,Argentina,Real Madrid,72,82,Left,LW
+100042,https://example.com/player/100042,D. Fernandez,Daniel Fernandez,27,1987-07-16,167,64,France,Manchester City,85,85,Right,RW
+100043,https://example.com/player/100043,D. Gonzalez,Daniel Gonzalez,34,1988-08-17,170,66,Germany,Liverpool,55,60,Left,CAM
+100044,https://example.com/player/100044,D. Moreau,Daniel Moreau,22,1989-09-18,173,68,Spain,Arsenal,68,78,Right,CM
+100045,https://example.com/player/100045,D. Dubois,Daniel Dubois,29,1990-10-19,176,70,England,Chelsea,81,81,Left,CDM
+100046,https://example.com/player/100046,D. Kovac,Daniel Kovac,36,1991-11-20,179,72,Portugal,Manchester United,94,99,Right,CB
+100047,https://example.com/player/100047,D. Petrov,Daniel Petrov,24,1992-12-21,182,74,Netherlands,Bayern Munich,64,74,Left,LB
+100048,https://example.com/player/100048,D. Nielsen,Daniel Nielsen,31,1993-01-22,185,76,Italy,Borussia Dortmund,77,77,Right,RB
+100049,https://example.com/player/100049,D. Andersson,Daniel Andersson,19,1994-02-23,188,78,Belgium,Paris Saint-Germain,90,95,Left,GK
+100050,https://example.com/player/100050,D. Popescu,Daniel Popescu,26,1995-03-24,191,80,Croatia,Juventus,60,70,Right,ST
+100051,https://example.com/player/100051,D. Novak,Daniel Novak,33,1996-04-25,194,82,Japan,Inter,73,73,Left,LW
+100052,https://example.com/player/100052,D. Kim,Daniel Kim,21,1997-05-26,166,84,South Korea,AC Milan,86,91,Right,RW
+100053,https://example.com/player/100053,D. Tanaka,Daniel Tanaka,28,1998-06-27,169,86,Nigeria,Atletico Madrid,56,66,Left,CAM
+100054,https://example.com/player/100054,D. Diallo,Daniel Diallo,35,1999-07-01,172,88,Senegal,Ajax,69,69,Right,CM
+100055,https://example.com/player/100055,D. Mensah,Daniel Mensah,23,2000-08-02,175,90,Ghana,Benfica,82,87,Left,CDM
+100056,https://example.com/player/100056,D. Okafor,Daniel Okafor,30,2001-09-03,178,92,Mexico,Porto,95,99,Right,CB
+100057,https://example.com/player/100057,D. Khan,Daniel Khan,18,2002-10-04,181,94,USA,Tottenham Hotspur,65,65,Left,LB
+100058,https://example.com/player/100058,D. Murphy,Daniel Murphy,25,2003-11-05,184,96,Canada,Napoli,78,83,Right,RB
+100059,https://example.com/player/100059,D. Bennett,Daniel Bennett,32,2004-12-06,187,59,Australia,RB Leipzig,91,99,Left,GK
+100060,https://example.com/player/100060,L. Silva,Lucas Silva,20,1985-01-07,190,61,Brazil,FC Barcelona,61,61,Right,ST
+100061,https://example.com/player/100061,L. Santos,Lucas Santos,27,1986-02-08,193,63,Argentina,Real Madrid,74,79,Left,LW
+100062,https://example.com/player/100062,L. Garcia,Lucas Garcia,34,1987-03-09,165,65,France,Manchester City,87,97,Right,RW
+100063,https://example.com/player/100063,L. Lopez,Lucas Lopez,22,1988-04-10,168,67,Germany,Liverpool,57,57,Left,CAM
+100064,https://example.com/player/100064,L. Martin,Lucas Martin,29,1989-05-11,171,69,Spain,Arsenal,70,75,Right,CM
+100065,https://example.com/player/100065,L. Brown,Lucas Brown,36,1990-06-12,174,71,England,Chelsea,83,93,Left,CDM
+100066,https://example.com/player/100066,L. Wilson,Lucas Wilson,24,1991-07-13,177,73,Portugal,Manchester United,96,96,Right,CB
+100067,https://example.com/player/100067,L. Anderson,Lucas Anderson,31,1992-08-14,180,75,Netherlands,Bayern Munich,66,71,Left,LB
+100068,https://example.com/player/100068,L. Muller,Lucas Muller,19,1993-09-15,183,77,Italy,Borussia Dortmund,79,89,Right,RB
+100069,https://example.com/player/100069,L. Schmidt,Lucas Schmidt,26,1994-10-16,186,79,Belgium,Paris Saint-Germain,92,92,Left,GK
+100070,https://example.com/player/100070,L. Rossi,Lucas Rossi,33,1995-11-17,189,81,Croatia,Juventus,62,67,Right,ST
+100071,https://example.com/player/100071,L. Costa,Lucas Costa,21,1996-12-18,192,83,Japan,Inter,75,85,Left,LW
+100072,https://example.com/player/100072,L. Fernandez,Lucas Fernandez,28,1997-01-19,195,85,South Korea,AC Milan,88,88,Right,RW
+100073,https://example.com/player/100073,L. Gonzalez,Lucas Gonzalez,35,1998-02-20,167,87,Nigeria,Atletico Madrid,58,63,Left,CAM
+100074,https://example.com/player/100074,L. Moreau,Lucas Moreau,23,1999-03-21,170,89,Senegal,Ajax,71,81,Right,CM
+100075,https://example.com/player/100075,L. Dubois,Lucas Dubois,30,2000-04-22,173,91,Ghana,Benfica,84,84,Left,CDM
+100076,https://example.com/player/100076,L. Kovac,Lucas Kovac,18,2001-05-23,176,93,Mexico,Porto,97,99,Right,CB
+100077,https://example.com/player/100077,L. Petrov,Lucas Petrov,25,2002-06-24,179,95,USA,Tottenham Hotspur,67,77,Left,LB
+100078,https://example.com/player/100078,L. Nielsen,Lucas Nielsen,32,2003-07-25,182,58,Canada,Napoli,80,80,Right,RB
+100079,https://example.com/player/100079,L. Andersson,Lucas Andersson,20,2004-08-26,185,60,Australia,RB Leipzig,93,98,Left,GK
+100080,https://example.com/player/100080,L. Popescu,Lucas Popescu,27,1985-09-27,188,62,Brazil,FC Barcelona,63,73,Right,ST
+100081,https://example.com/player/100081,L. Novak,Lucas Novak,34,1986-10-01,191,64,Argentina,Real Madrid,76,76,Left,LW
+100082,https://example.com/player/100082,L. Kim,Lucas Kim,22,1987-11-02,194,66,France,Manchester City,89,94,Right,RW
+100083,https://example.com/player/100083,L. Tanaka,Lucas Tanaka,29,1988-12-03,166,68,Germany,Liverpool,59,69,Left,CAM
+100084,https://example.com/player/100084,L. Diallo,Lucas Diallo,36,1989-01-04,169,70,Spain,Arsenal,72,72,Right,CM
+100085,https://example.com/player/100085,L. Mensah,Lucas Mensah,24,1990-02-05,172,72,England,Chelsea,85,90,Left,CDM
+100086,https://example.com/player/100086,L. Okafor,Lucas Okafor,31,1991-03-06,175,74,Portugal,Manchester United,55,65,Right,CB
+100087,https://example.com/player/100087,L. Khan,Lucas Khan,19,1992-04-07,178,76,Netherlands,Bayern Munich,68,68,Left,LB
+100088,https://example.com/player/100088,L. Murphy,Lucas Murphy,26,1993-05-08,181,78,Italy,Borussia Dortmund,81,86,Right,RB
+100089,https://example.com/player/100089,L. Bennett,Lucas Bennett,33,1994-06-09,184,80,Belgium,Paris Saint-Germain,94,99,Left,GK
+100090,https://example.com/player/100090,M. Silva,Mateo Silva,21,1995-07-10,187,82,Croatia,Juventus,64,64,Right,ST
+100091,https://example.com/player/100091,M. Santos,Mateo Santos,28,1996-08-11,190,84,Japan,Inter,77,82,Left,LW
+100092,https://example.com/player/100092,M. Garcia,Mateo Garcia,35,1997-09-12,193,86,South Korea,AC Milan,90,99,Right,RW
+100093,https://example.com/player/100093,M. Lopez,Mateo Lopez,23,1998-10-13,165,88,Nigeria,Atletico Madrid,60,60,Left,CAM
+100094,https://example.com/player/100094,M. Martin,Mateo Martin,30,1999-11-14,168,90,Senegal,Ajax,73,78,Right,CM
+100095,https://example.com/player/100095,M. Brown,Mateo Brown,18,2000-12-15,171,92,Ghana,Benfica,86,96,Left,CDM
+100096,https://example.com/player/100096,M. Wilson,Mateo Wilson,25,2001-01-16,174,94,Mexico,Porto,56,56,Right,CB
+100097,https://example.com/player/100097,M. Anderson,Mateo Anderson,32,2002-02-17,177,96,USA,Tottenham Hotspur,69,74,Left,LB
+100098,https://example.com/player/100098,M. Muller,Mateo Muller,20,2003-03-18,180,59,Canada,Napoli,82,92,Right,RB
+100099,https://example.com/player/100099,M. Schmidt,Mateo Schmidt,27,2004-04-19,183,61,Australia,RB Leipzig,95,95,Left,GK
+100100,https://example.com/player/100100,M. Rossi,Mateo Rossi,34,1985-05-20,186,63,Brazil,FC Barcelona,65,70,Right,ST
+100101,https://example.com/player/100101,M. Costa,Mateo Costa,22,1986-06-21,189,65,Argentina,Real Madrid,78,88,Left,LW
+100102,https://example.com/player/100102,M. Fernandez,Mateo Fernandez,29,1987-07-22,192,67,France,Manchester City,91,91,Right,RW
+100103,https://example.com/player/100103,M. Gonzalez,Mateo Gonzalez,36,1988-08-23,195,69,Germany,Liverpool,61,66,Left,CAM
+100104,https://example.com/player/100104,M. Moreau,Mateo Moreau,24,1989-09-24,167,71,Spain,Arsenal,74,84,Right,CM
+100105,https://example.com/player/100105,M. Dubois,Mateo Dubois,31,1990-10-25,170,73,England,Chelsea,87,87,Left,CDM
+100106,https://example.com/player/100106,M. Kovac,Mateo Kovac,19,1991-11-26,173,75,Portugal,Manchester United,57,62,Right,CB
+100107,https://example.com/player/100107,M. Petrov,Mateo Petrov,26,1992-12-27,176,77,Netherlands,Bayern Munich,70,80,Left,LB
+100108,https://example.com/player/100108,M. Nielsen,Mateo Nielsen,33,1993-01-01,179,79,Italy,Borussia Dortmund,83,83,Right,RB
+100109,https://example.com/player/100109,M. Andersson,Mateo Andersson,21,1994-02-02,182,81,Belgium,Paris Saint-Germain,96,99,Left,GK
+100110,https://example.com/player/100110,M. Popescu,Mateo Popescu,28,1995-03-03,185,83,Croatia,Juventus,66,76,Right,ST
+100111,https://example.com/player/100111,M. Novak,Mateo Novak,35,1996-04-04,188,85,Japan,Inter,79,79,Left,LW
+100112,https://example.com/player/100112,M. Kim,Mateo Kim,23,1997-05-05,191,87,South Korea,AC Milan,92,97,Right,RW
+100113,https://example.com/player/100113,M. Tanaka,Mateo Tanaka,30,1998-06-06,194,89,Nigeria,Atletico Madrid,62,72,Left,CAM
+100114,https://example.com/player/100114,M. Diallo,Mateo Diallo,18,1999-07-07,166,91,Senegal,Ajax,75,75,Right,CM
+100115,https://example.com/player/100115,M. Mensah,Mateo Mensah,25,2000-08-08,169,93,Ghana,Benfica,88,93,Left,CDM
+100116,https://example.com/player/100116,M. Okafor,Mateo Okafor,32,2001-09-09,172,95,Mexico,Porto,58,68,Right,CB
+100117,https://example.com/player/100117,M. Khan,Mateo Khan,20,2002-10-10,175,58,USA,Tottenham Hotspur,71,71,Left,LB
+100118,https://example.com/player/100118,M. Murphy,Mateo Murphy,27,2003-11-11,178,60,Canada,Napoli,84,89,Right,RB
+100119,https://example.com/player/100119,M. Bennett,Mateo Bennett,34,2004-12-12,181,62,Australia,RB Leipzig,97,99,Left,GK
+100120,https://example.com/player/100120,N. Silva,Noah Silva,22,1985-01-13,184,64,Brazil,FC Barcelona,67,67,Right,ST
+100121,https://example.com/player/100121,N. Santos,Noah Santos,29,1986-02-14,187,66,Argentina,Real Madrid,80,85,Left,LW
+100122,https://example.com/player/100122,N. Garcia,Noah Garcia,36,1987-03-15,190,68,France,Manchester City,93,99,Right,RW
+100123,https://example.com/player/100123,N. Lopez,Noah Lopez,24,1988-04-16,193,70,Germany,Liverpool,63,63,Left,CAM
+100124,https://example.com/player/100124,N. Martin,Noah Martin,31,1989-05-17,165,72,Spain,Arsenal,76,81,Right,CM
+100125,https://example.com/player/100125,N. Brown,Noah Brown,19,1990-06-18,168,74,England,Chelsea,89,99,Left,CDM
+100126,https://example.com/player/100126,N. Wilson,Noah Wilson,26,1991-07-19,171,76,Portugal,Manchester United,59,59,Right,CB
+100127,https://example.com/player/100127,N. Anderson,Noah Anderson,33,1992-08-20,174,78,Netherlands,Bayern Munich,72,77,Left,LB
+100128,https://example.com/player/100128,N. Muller,Noah Muller,21,1993-09-21,177,80,Italy,Borussia Dortmund,85,95,Right,RB
+100129,https://example.com/player/100129,N. Schmidt,Noah Schmidt,28,1994-10-22,180,82,Belgium,Paris Saint-Germain,55,55,Left,GK
+100130,https://example.com/player/100130,N. Rossi,Noah Rossi,35,1995-11-23,183,84,Croatia,Juventus,68,73,Right,ST
+100131,https://example.com/player/100131,N. Costa,Noah Costa,23,1996-12-24,186,86,Japan,Inter,81,91,Left,LW
+100132,https://example.com/player/100132,N. Fernandez,Noah Fernandez,30,1997-01-25,189,88,South Korea,AC Milan,94,94,Right,RW
+100133,https://example.com/player/100133,N. Gonzalez,Noah Gonzalez,18,1998-02-26,192,90,Nigeria,Atletico Madrid,64,69,Left,CAM
+100134,https://example.com/player/100134,N. Moreau,Noah Moreau,25,1999-03-27,195,92,Senegal,Ajax,77,87,Right,CM
+100135,https://example.com/player/100135,N. Dubois,Noah Dubois,32,2000-04-01,167,94,Ghana,Benfica,90,90,Left,CDM
+100136,https://example.com/player/100136,N. Kovac,Noah Kovac,20,2001-05-02,170,96,Mexico,Porto,60,65,Right,CB
+100137,https://example.com/player/100137,N. Petrov,Noah Petrov,27,2002-06-03,173,59,USA,Tottenham Hotspur,73,83,Left,LB
+100138,https://example.com/player/100138,N. Nielsen,Noah Nielsen,34,2003-07-04,176,61,Canada,Napoli,86,86,Right,RB
+100139,https://example.com/player/100139,N. Andersson,Noah Andersson,22,2004-08-05,179,63,Australia,RB Leipzig,56,61,Left,GK
+100140,https://example.com/player/100140,N. Popescu,Noah Popescu,29,1985-09-06,182,65,Brazil,FC Barcelona,69,79,Right,ST
+100141,https://example.com/player/100141,N. Novak,Noah Novak,36,1986-10-07,185,67,Argentina,Real Madrid,82,82,Left,LW
+100142,https://example.com/player/100142,N. Kim,Noah Kim,24,1987-11-08,188,69,France,Manchester City,95,99,Right,RW
+100143,https://example.com/player/100143,N. Tanaka,Noah Tanaka,31,1988-12-09,191,71,Germany,Liverpool,65,75,Left,CAM
+100144,https://example.com/player/100144,N. Diallo,Noah Diallo,19,1989-01-10,194,73,Spain,Arsenal,78,78,Right,CM
+100145,https://example.com/player/100145,N. Mensah,Noah Mensah,26,1990-02-11,166,75,England,Chelsea,91,96,Left,CDM
+100146,https://example.com/player/100146,N. Okafor,Noah Okafor,33,1991-03-12,169,77,Portugal,Manchester United,61,71,Right,CB
+100147,https://example.com/player/100147,N. Khan,Noah Khan,21,1992-04-13,172,79,Netherlands,Bayern Munich,74,74,Left,LB
+100148,https://example.com/player/100148,N. Murphy,Noah Murphy,28,1993-05-14,175,81,Italy,Borussia Dortmund,87,92,Right,RB
+100149,https://example.com/player/100149,N. Bennett,Noah Bennett,35,1994-06-15,178,83,Belgium,Paris Saint-Germain,57,67,Left,GK
+100150,https://example.com/player/100150,E. Silva,Ethan Silva,23,1995-07-16,181,85,Croatia,Juventus,70,70,Right,ST
+100151,https://example.com/player/100151,E. Santos,Ethan Santos,30,1996-08-17,184,87,Japan,Inter,83,88,Left,LW
+100152,https://example.com/player/100152,E. Garcia,Ethan Garcia,18,1997-09-18,187,89,South Korea,AC Milan,96,99,Right,RW
+100153,https://example.com/player/100153,E. Lopez,Ethan Lopez,25,1998-10-19,190,91,Nigeria,Atletico Madrid,66,66,Left,CAM
+100154,https://example.com/player/100154,E. Martin,Ethan Martin,32,1999-11-20,193,93,Senegal,Ajax,79,84,Right,CM
+100155,https://example.com/player/100155,E. Brown,Ethan Brown,20,2000-12-21,165,95,Ghana,Benfica,92,99,Left,CDM
+100156,https://example.com/player/100156,E. Wilson,Ethan Wilson,27,2001-01-22,168,58,Mexico,Porto,62,62,Right,CB
+100157,https://example.com/player/100157,E. Anderson,Ethan Anderson,34,2002-02-23,171,60,USA,Tottenham Hotspur,75,80,Left,LB
+100158,https://example.com/player/100158,E. Muller,Ethan Muller,22,2003-03-24,174,62,Canada,Napoli,88,98,Right,RB
+100159,https://example.com/player/100159,E. Schmidt,Ethan Schmidt,29,2004-04-25,177,64,Australia,RB Leipzig,58,58,Left,GK
+100160,https://example.com/player/100160,E. Rossi,Ethan Rossi,36,1985-05-26,180,66,Brazil,FC Barcelona,71,76,Right,ST
+100161,https://example.com/player/100161,E. Costa,Ethan Costa,24,1986-06-27,183,68,Argentina,Real Madrid,84,94,Left,LW
+100162,https://example.com/player/100162,E. Fernandez,Ethan Fernandez,31,1987-07-01,186,70,France,Manchester City,97,97,Right,RW
+100163,https://example.com/player/100163,E. Gonzalez,Ethan Gonzalez,19,1988-08-02,189,72,Germany,Liverpool,67,72,Left,CAM
+100164,https://example.com/player/100164,E. Moreau,Ethan Moreau,26,1989-09-03,192,74,Spain,Arsenal,80,90,Right,CM
+100165,https://example.com/player/100165,E. Dubois,Ethan Dubois,33,1990-10-04,195,76,England,Chelsea,93,93,Left,CDM
+100166,https://example.com/player/100166,E. Kovac,Ethan Kovac,21,1991-11-05,167,78,Portugal,Manchester United,63,68,Right,CB
+100167,https://example.com/player/100167,E. Petrov,Ethan Petrov,28,1992-12-06,170,80,Netherlands,Bayern Munich,76,86,Left,LB
+100168,https://example.com/player/100168,E. Nielsen,Ethan Nielsen,35,1993-01-07,173,82,Italy,Borussia Dortmund,89,89,Right,RB
+100169,https://example.com/player/100169,E. Andersson,Ethan Andersson,23,1994-02-08,176,84,Belgium,Paris Saint-Germain,59,64,Left,GK
+100170,https://example.com/player/100170,E. Popescu,Ethan Popescu,30,1995-03-09,179,86,Croatia,Juventus,72,82,Right,ST
+100171,https://example.com/player/100171,E. Novak,Ethan Novak,18,1996-04-10,182,88,Japan,Inter,85,85,Left,LW
+100172,https://example.com/player/100172,E. Kim,Ethan Kim,25,1997-05-11,185,90,South Korea,AC Milan,55,60,Right,RW
+100173,https://example.com/player/100173,E. Tanaka,Ethan Tanaka,32,1998-06-12,188,92,Nigeria,Atletico Madrid,68,78,Left,CAM
+100174,https://example.com/player/100174,E. Diallo,Ethan Diallo,20,1999-07-13,191,94,Senegal,Ajax,81,81,Right,CM
+100175,https://example.com/player/100175,E. Mensah,Ethan Mensah,27,2000-08-14,194,96,Ghana,Benfica,94,99,Left,CDM
+100176,https://example.com/player/100176,E. Okafor,Ethan Okafor,34,2001-09-15,166,59,Mexico,Porto,64,74,Right,CB
+100177,https://example.com/player/100177,E. Khan,Ethan Khan,22,2002-10-16,169,61,USA,Tottenham Hotspur,77,77,Left,LB
+100178,https://example.com/player/100178,E. Murphy,Ethan Murphy,29,2003-11-17,172,63,Canada,Napoli,90,95,Right,RB
+100179,https://example.com/player/100179,E. Bennett,Ethan Bennett,36,2004-12-18,175,65,Australia,RB Leipzig,60,70,Left,GK
+100180,https://example.com/player/100180,L. Silva,Leo Silva,24,1985-01-19,178,67,Brazil,FC Barcelona,73,73,Right,ST
+100181,https://example.com/player/100181,L. Santos,Leo Santos,31,1986-02-20,181,69,Argentina,Real Madrid,86,91,Left,LW
+100182,https://example.com/player/100182,L. Garcia,Leo Garcia,19,1987-03-21,184,71,France,Manchester City,56,66,Right,RW
+100183,https://example.com/player/100183,L. Lopez,Leo Lopez,26,1988-04-22,187,73,Germany,Liverpool,69,69,Left,CAM
+100184,https://example.com/player/100184,L. Martin,Leo Martin,33,1989-05-23,190,75,Spain,Arsenal,82,87,Right,CM
+100185,https://example.com/player/100185,L. Brown,Leo Brown,21,1990-06-24,193,77,England,Chelsea,95,99,Left,CDM
+100186,https://example.com/player/100186,L. Wilson,Leo Wilson,28,1991-07-25,165,79,Portugal,Manchester United,65,65,Right,CB
+100187,https://example.com/player/100187,L. Anderson,Leo Anderson,35,1992-08-26,168,81,Netherlands,Bayern Munich,78,83,Left,LB
+100188,https://example.com/player/100188,L. Muller,Leo Muller,23,1993-09-27,171,83,Italy,Borussia Dortmund,91,99,Right,RB
+100189,https://example.com/player/100189,L. Schmidt,Leo Schmidt,30,1994-10-01,174,85,Belgium,Paris Saint-Germain,61,61,Left,GK
+100190,https://example.com/player/100190,L. Rossi,Leo Rossi,18,1995-11-02,177,87,Croatia,Juventus,74,79,Right,ST
+100191,https://example.com/player/100191,L. Costa,Leo Costa,25,1996-12-03,180,89,Japan,Inter,87,97,Left,LW
+100192,https://example.com/player/100192,L. Fernandez,Leo Fernandez,32,1997-01-04,183,91,South Korea,AC Milan,57,57,Right,RW
+100193,https://example.com/player/100193,L. Gonzalez,Leo Gonzalez,20,1998-02-05,186,93,Nigeria,Atletico Madrid,70,75,Left,CAM
+100194,https://example.com/player/100194,L. Moreau,Leo Moreau,27,1999-03-06,189,95,Senegal,Ajax,83,93,Right,CM
+100195,https://example.com/player/100195,L. Dubois,Leo Dubois,34,2000-04-07,192,58,Ghana,Benfica,96,96,Left,CDM
+100196,https://example.com/player/100196,L. Kovac,Leo Kovac,22,2001-05-08,195,60,Mexico,Porto,66,71,Right,CB
+100197,https://example.com/player/100197,L. Petrov,Leo Petrov,29,2002-06-09,167,62,USA,Tottenham Hotspur,79,89,Left,LB
+100198,https://example.com/player/100198,L. Nielsen,Leo Nielsen,36,2003-07-10,170,64,Canada,Napoli,92,92,Right,RB
+100199,https://example.com/player/100199,L. Andersson,Leo Andersson,24,2004-08-11,173,66,Australia,RB Leipzig,62,67,Left,GK
+100200,https://example.com/player/100200,L. Popescu,Leo Popescu,31,1985-09-12,176,68,Brazil,FC Barcelona,75,85,Right,ST
+100201,https://example.com/player/100201,L. Novak,Leo Novak,19,1986-10-13,179,70,Argentina,Real Madrid,88,88,Left,LW
+100202,https://example.com/player/100202,L. Kim,Leo Kim,26,1987-11-14,182,72,France,Manchester City,58,63,Right,RW
+100203,https://example.com/player/100203,L. Tanaka,Leo Tanaka,33,1988-12-15,185,74,Germany,Liverpool,71,81,Left,CAM
+100204,https://example.com/player/100204,L. Diallo,Leo Diallo,21,1989-01-16,188,76,Spain,Arsenal,84,84,Right,CM
+100205,https://example.com/player/100205,L. Mensah,Leo Mensah,28,1990-02-17,191,78,England,Chelsea,97,99,Left,CDM
+100206,https://example.com/player/100206,L. Okafor,Leo Okafor,35,1991-03-18,194,80,Portugal,Manchester United,67,77,Right,CB
+100207,https://example.com/player/100207,L. Khan,Leo Khan,23,1992-04-19,166,82,Netherlands,Bayern Munich,80,80,Left,LB
+100208,https://example.com/player/100208,L. Murphy,Leo Murphy,30,1993-05-20,169,84,Italy,Borussia Dortmund,93,98,Right,RB
+100209,https://example.com/player/100209,L. Bennett,Leo Bennett,18,1994-06-21,172,86,Belgium,Paris Saint-Germain,63,73,Left,GK
+100210,https://example.com/player/100210,G. Silva,Gabriel Silva,25,1995-07-22,175,88,Croatia,Juventus,76,76,Right,ST
+100211,https://example.com/player/100211,G. Santos,Gabriel Santos,32,1996-08-23,178,90,Japan,Inter,89,94,Left,LW
+100212,https://example.com/player/100212,G. Garcia,Gabriel Garcia,20,1997-09-24,181,92,South Korea,AC Milan,59,69,Right,RW
+100213,https://example.com/player/100213,G. Lopez,Gabriel Lopez,27,1998-10-25,184,94,Nigeria,Atletico Madrid,72,72,Left,CAM
+100214,https://example.com/player/100214,G. Martin,Gabriel Martin,34,1999-11-26,187,96,Senegal,Ajax,85,90,Right,CM
+100215,https://example.com/player/100215,G. Brown,Gabriel Brown,22,2000-12-27,190,59,Ghana,Benfica,55,65,Left,CDM
+100216,https://example.com/player/100216,G. Wilson,Gabriel Wilson,29,2001-01-01,193,61,Mexico,Porto,68,68,Right,CB
+100217,https://example.com/player/100217,G. Anderson,Gabriel Anderson,36,2002-02-02,165,63,USA,Tottenham Hotspur,81,86,Left,LB
+100218,https://example.com/player/100218,G. Muller,Gabriel Muller,24,2003-03-03,168,65,Canada,Napoli,94,99,Right,RB
+100219,https://example.com/player/100219,G. Schmidt,Gabriel Schmidt,31,2004-04-04,171,67,Australia,RB Leipzig,64,64,Left,GK
+100220,https://example.com/player/100220,G. Rossi,Gabriel Rossi,19,1985-05-05,174,69,Brazil,FC Barcelona,77,82,Right,ST
+100221,https://example.com/player/100221,G. Costa,Gabriel Costa,26,1986-06-06,177,71,Argentina,Real Madrid,90,99,Left,LW
+100222,https://example.com/player/100222,G. Fernandez,Gabriel Fernandez,33,1987-07-07,180,73,France,Manchester City,60,60,Right,RW
+100223,https://example.com/player/100223,G. Gonzalez,Gabriel Gonzalez,21,1988-08-08,183,75,Germany,Liverpool,73,78,Left,CAM
+100224,https://example.com/player/100224,G. Moreau,Gabriel Moreau,28,1989-09-09,186,77,Spain,Arsenal,86,96,Right,CM
+100225,https://example.com/player/100225,G. Dubois,Gabriel Dubois,35,1990-10-10,189,79,England,Chelsea,56,56,Left,CDM
+100226,https://example.com/player/100226,G. Kovac,Gabriel Kovac,23,1991-11-11,192,81,Portugal,Manchester United,69,74,Right,CB
+100227,https://example.com/player/100227,G. Petrov,Gabriel Petrov,30,1992-12-12,195,83,Netherlands,Bayern Munich,82,92,Left,LB
+100228,https://example.com/player/100228,G. Nielsen,Gabriel Nielsen,18,1993-01-13,167,85,Italy,Borussia Dortmund,95,95,Right,RB
+100229,https://example.com/player/100229,G. Andersson,Gabriel Andersson,25,1994-02-14,170,87,Belgium,Paris Saint-Germain,65,70,Left,GK
+100230,https://example.com/player/100230,G. Popescu,Gabriel Popescu,32,1995-03-15,173,89,Croatia,Juventus,78,88,Right,ST
+100231,https://example.com/player/100231,G. Novak,Gabriel Novak,20,1996-04-16,176,91,Japan,Inter,91,91,Left,LW
+100232,https://example.com/player/100232,G. Kim,Gabriel Kim,27,1997-05-17,179,93,South Korea,AC Milan,61,66,Right,RW
+100233,https://example.com/player/100233,G. Tanaka,Gabriel Tanaka,34,1998-06-18,182,95,Nigeria,Atletico Madrid,74,84,Left,CAM
+100234,https://example.com/player/100234,G. Diallo,Gabriel Diallo,22,1999-07-19,185,58,Senegal,Ajax,87,87,Right,CM
+100235,https://example.com/player/100235,G. Mensah,Gabriel Mensah,29,2000-08-20,188,60,Ghana,Benfica,57,62,Left,CDM
+100236,https://example.com/player/100236,G. Okafor,Gabriel Okafor,36,2001-09-21,191,62,Mexico,Porto,70,80,Right,CB
+100237,https://example.com/player/100237,G. Khan,Gabriel Khan,24,2002-10-22,194,64,USA,Tottenham Hotspur,83,83,Left,LB
+100238,https://example.com/player/100238,G. Murphy,Gabriel Murphy,31,2003-11-23,166,66,Canada,Napoli,96,99,Right,RB
+100239,https://example.com/player/100239,G. Bennett,Gabriel Bennett,19,2004-12-24,169,68,Australia,RB Leipzig,66,76,Left,GK
+100240,https://example.com/player/100240,M. Silva,Marco Silva,26,1985-01-25,172,70,Brazil,FC Barcelona,79,79,Right,ST
+100241,https://example.com/player/100241,M. Santos,Marco Santos,33,1986-02-26,175,72,Argentina,Real Madrid,92,97,Left,LW
+100242,https://example.com/player/100242,M. Garcia,Marco Garcia,21,1987-03-27,178,74,France,Manchester City,62,72,Right,RW
+100243,https://example.com/player/100243,M. Lopez,Marco Lopez,28,1988-04-01,181,76,Germany,Liverpool,75,75,Left,CAM
+100244,https://example.com/player/100244,M. Martin,Marco Martin,35,1989-05-02,184,78,Spain,Arsenal,88,93,Right,CM
+100245,https://example.com/player/100245,M. Brown,Marco Brown,23,1990-06-03,187,80,England,Chelsea,58,68,Left,CDM
+100246,https://example.com/player/100246,M. Wilson,Marco Wilson,30,1991-07-04,190,82,Portugal,Manchester United,71,71,Right,CB
+100247,https://example.com/player/100247,M. Anderson,Marco Anderson,18,1992-08-05,193,84,Netherlands,Bayern Munich,84,89,Left,LB
+100248,https://example.com/player/100248,M. Muller,Marco Muller,25,1993-09-06,165,86,Italy,Borussia Dortmund,97,99,Right,RB
+100249,https://example.com/player/100249,M. Schmidt,Marco Schmidt,32,1994-10-07,168,88,Belgium,Paris Saint-Germain,67,67,Left,GK
+100250,https://example.com/player/100250,M. Rossi,Marco Rossi,20,1995-11-08,171,90,Croatia,Juventus,80,85,Right,ST
+100251,https://example.com/player/100251,M. Costa,Marco Costa,27,1996-12-09,174,92,Japan,Inter,93,99,Left,LW
+100252,https://example.com/player/100252,M. Fernandez,Marco Fernandez,34,1997-01-10,177,94,South Korea,AC Milan,63,63,Right,RW
+100253,https://example.com/player/100253,M. Gonzalez,Marco Gonzalez,22,1998-02-11,180,96,Nigeria,Atletico Madrid,76,81,Left,CAM
+100254,https://example.com/player/100254,M. Moreau,Marco Moreau,29,1999-03-12,183,59,Senegal,Ajax,89,99,Right,CM
+100255,https://example.com/player/100255,M. Dubois,Marco Dubois,36,2000-04-13,186,61,Ghana,Benfica,59,59,Left,CDM
+100256,https://example.com/player/100256,M. Kovac,Marco Kovac,24,2001-05-14,189,63,Mexico,Porto,72,77,Right,CB
+100257,https://example.com/player/100257,M. Petrov,Marco Petrov,31,2002-06-15,192,65,USA,Tottenham Hotspur,85,95,Left,LB
+100258,https://example.com/player/100258,M. Nielsen,Marco Nielsen,19,2003-07-16,195,67,Canada,Napoli,55,55,Right,RB
+100259,https://example.com/player/100259,M. Andersson,Marco Andersson,26,2004-08-17,167,69,Australia,RB Leipzig,68,73,Left,GK
+100260,https://example.com/player/100260,M. Popescu,Marco Popescu,33,1985-09-18,170,71,Brazil,FC Barcelona,81,91,Right,ST
+100261,https://example.com/player/100261,M. Novak,Marco Novak,21,1986-10-19,173,73,Argentina,Real Madrid,94,94,Left,LW
+100262,https://example.com/player/100262,M. Kim,Marco Kim,28,1987-11-20,176,75,France,Manchester City,64,69,Right,RW
+100263,https://example.com/player/100263,M. Tanaka,Marco Tanaka,35,1988-12-21,179,77,Germany,Liverpool,77,87,Left,CAM
+100264,https://example.com/player/100264,M. Diallo,Marco Diallo,23,1989-01-22,182,79,Spain,Arsenal,90,90,Right,CM
+100265,https://example.com/player/100265,M. Mensah,Marco Mensah,30,1990-02-23,185,81,England,Chelsea,60,65,Left,CDM
+100266,https://example.com/player/100266,M. Okafor,Marco Okafor,18,1991-03-24,188,83,Portugal,Manchester United,73,83,Right,CB
+100267,https://example.com/player/100267,M. Khan,Marco Khan,25,1992-04-25,191,85,Netherlands,Bayern Munich,86,86,Left,LB
+100268,https://example.com/player/100268,M. Murphy,Marco Murphy,32,1993-05-26,194,87,Italy,Borussia Dortmund,56,61,Right,RB
+100269,https://example.com/player/100269,M. Bennett,Marco Bennett,20,1994-06-27,166,89,Belgium,Paris Saint-Germain,69,79,Left,GK
+100270,https://example.com/player/100270,A. Silva,Adrian Silva,27,1995-07-01,169,91,Croatia,Juventus,82,82,Right,ST
+100271,https://example.com/player/100271,A. Santos,Adrian Santos,34,1996-08-02,172,93,Japan,Inter,95,99,Left,LW
+100272,https://example.com/player/100272,A. Garcia,Adrian Garcia,22,1997-09-03,175,95,South Korea,AC Milan,65,75,Right,RW
+100273,https://example.com/player/100273,A. Lopez,Adrian Lopez,29,1998-10-04,178,58,Nigeria,Atletico Madrid,78,78,Left,CAM
+100274,https://example.com/player/100274,A. Martin,Adrian Martin,36,1999-11-05,181,60,Senegal,Ajax,91,96,Right,CM
+100275,https://example.com/player/100275,A. Brown,Adrian Brown,24,2000-12-06,184,62,Ghana,Benfica,61,71,Left,CDM
+100276,https://example.com/player/100276,A. Wilson,Adrian Wilson,31,2001-01-07,187,64,Mexico,Porto,74,74,Right,CB
+100277,https://example.com/player/100277,A. Anderson,Adrian Anderson,19,2002-02-08,190,66,USA,Tottenham Hotspur,87,92,Left,LB
+100278,https://example.com/player/100278,A. Muller,Adrian Muller,26,2003-03-09,193,68,Canada,Napoli,57,67,Right,RB
+100279,https://example.com/player/100279,A. Schmidt,Adrian Schmidt,33,2004-04-10,165,70,Australia,RB Leipzig,70,70,Left,GK
+100280,https://example.com/player/100280,A. Rossi,Adrian Rossi,21,1985-05-11,168,72,Brazil,FC Barcelona,83,88,Right,ST
+100281,https://example.com/player/100281,A. Costa,Adrian Costa,28,1986-06-12,171,74,Argentina,Real Madrid,96,99,Left,LW
+100282,https://example.com/player/100282,A. Fernandez,Adrian Fernandez,35,1987-07-13,174,76,France,Manchester City,66,66,Right,RW
+100283,https://example.com/player/100283,A. Gonzalez,Adrian Gonzalez,23,1988-08-14,177,78,Germany,Liverpool,79,84,Left,CAM
+100284,https://example.com/player/100284,A. Moreau,Adrian Moreau,30,1989-09-15,180,80,Spain,Arsenal,92,99,Right,CM
+100285,https://example.com/player/100285,A. Dubois,Adrian Dubois,18,1990-10-16,183,82,England,Chelsea,62,62,Left,CDM
+100286,https://example.com/player/100286,A. Kovac,Adrian Kovac,25,1991-11-17,186,84,Portugal,Manchester United,75,80,Right,CB
+100287,https://example.com/player/100287,A. Petrov,Adrian Petrov,32,1992-12-18,189,86,Netherlands,Bayern Munich,88,98,Left,LB
+100288,https://example.com/player/100288,A. Nielsen,Adrian Nielsen,20,1993-01-19,192,88,Italy,Borussia Dortmund,58,58,Right,RB
+100289,https://example.com/player/100289,A. Andersson,Adrian Andersson,27,1994-02-20,195,90,Belgium,Paris Saint-Germain,71,76,Left,GK
+100290,https://example.com/player/100290,A. Popescu,Adrian Popescu,34,1995-03-21,167,92,Croatia,Juventus,84,94,Right,ST
+100291,https://example.com/player/100291,A. Novak,Adrian Novak,22,1996-04-22,170,94,Japan,Inter,97,97,Left,LW
+100292,https://example.com/player/100292,A. Kim,Adrian Kim,29,1997-05-23,173,96,South Korea,AC Milan,67,72,Right,RW
+100293,https://example.com/player/100293,A. Tanaka,Adrian Tanaka,36,1998-06-24,176,59,Nigeria,Atletico Madrid,80,90,Left,CAM
+100294,https://example.com/player/100294,A. Diallo,Adrian Diallo,24,1999-07-25,179,61,Senegal,Ajax,93,93,Right,CM
+100295,https://example.com/player/100295,A. Mensah,Adrian Mensah,31,2000-08-26,182,63,Ghana,Benfica,63,68,Left,CDM
+100296,https://example.com/player/100296,A. Okafor,Adrian Okafor,19,2001-09-27,185,65,Mexico,Porto,76,86,Right,CB
+100297,https://example.com/player/100297,A. Khan,Adrian Khan,26,2002-10-01,188,67,USA,Tottenham Hotspur,89,89,Left,LB
+100298,https://example.com/player/100298,A. Murphy,Adrian Murphy,33,2003-11-02,191,69,Canada,Napoli,59,64,Right,RB
+100299,https://example.com/player/100299,A. Bennett,Adrian Bennett,21,2004-12-03,194,71,Australia,RB Leipzig,72,82,Left,GK
+100300,https://example.com/player/100300,J. Silva,Julian Silva,28,1985-01-04,166,73,Brazil,FC Barcelona,85,85,Right,ST
+100301,https://example.com/player/100301,J. Santos,Julian Santos,35,1986-02-05,169,75,Argentina,Real Madrid,55,60,Left,LW
+100302,https://example.com/player/100302,J. Garcia,Julian Garcia,23,1987-03-06,172,77,France,Manchester City,68,78,Right,RW
+100303,https://example.com/player/100303,J. Lopez,Julian Lopez,30,1988-04-07,175,79,Germany,Liverpool,81,81,Left,CAM
+100304,https://example.com/player/100304,J. Martin,Julian Martin,18,1989-05-08,178,81,Spain,Arsenal,94,99,Right,CM
+100305,https://example.com/player/100305,J. Brown,Julian Brown,25,1990-06-09,181,83,England,Chelsea,64,74,Left,CDM
+100306,https://example.com/player/100306,J. Wilson,Julian Wilson,32,1991-07-10,184,85,Portugal,Manchester United,77,77,Right,CB
+100307,https://example.com/player/100307,J. Anderson,Julian Anderson,20,1992-08-11,187,87,Netherlands,Bayern Munich,90,95,Left,LB
+100308,https://example.com/player/100308,J. Muller,Julian Muller,27,1993-09-12,190,89,Italy,Borussia Dortmund,60,70,Right,RB
+100309,https://example.com/player/100309,J. Schmidt,Julian Schmidt,34,1994-10-13,193,91,Belgium,Paris Saint-Germain,73,73,Left,GK
+100310,https://example.com/player/100310,J. Rossi,Julian Rossi,22,1995-11-14,165,93,Croatia,Juventus,86,91,Right,ST
+100311,https://example.com/player/100311,J. Costa,Julian Costa,29,1996-12-15,168,95,Japan,Inter,56,66,Left,LW
+100312,https://example.com/player/100312,J. Fernandez,Julian Fernandez,36,1997-01-16,171,58,South Korea,AC Milan,69,69,Right,RW
+100313,https://example.com/player/100313,J. Gonzalez,Julian Gonzalez,24,1998-02-17,174,60,Nigeria,Atletico Madrid,82,87,Left,CAM
+100314,https://example.com/player/100314,J. Moreau,Julian Moreau,31,1999-03-18,177,62,Senegal,Ajax,95,99,Right,CM
+100315,https://example.com/player/100315,J. Dubois,Julian Dubois,19,2000-04-19,180,64,Ghana,Benfica,65,65,Left,CDM
+100316,https://example.com/player/100316,J. Kovac,Julian Kovac,26,2001-05-20,183,66,Mexico,Porto,78,83,Right,CB
+100317,https://example.com/player/100317,J. Petrov,Julian Petrov,33,2002-06-21,186,68,USA,Tottenham Hotspur,91,99,Left,LB
+100318,https://example.com/player/100318,J. Nielsen,Julian Nielsen,21,2003-07-22,189,70,Canada,Napoli,61,61,Right,RB
+100319,https://example.com/player/100319,J. Andersson,Julian Andersson,28,2004-08-23,192,72,Australia,RB Leipzig,74,79,Left,GK
+100320,https://example.com/player/100320,J. Popescu,Julian Popescu,35,1985-09-24,195,74,Brazil,FC Barcelona,87,97,Right,ST
+100321,https://example.com/player/100321,J. Novak,Julian Novak,23,1986-10-25,167,76,Argentina,Real Madrid,57,57,Left,LW
+100322,https://example.com/player/100322,J. Kim,Julian Kim,30,1987-11-26,170,78,France,Manchester City,70,75,Right,RW
+100323,https://example.com/player/100323,J. Tanaka,Julian Tanaka,18,1988-12-27,173,80,Germany,Liverpool,83,93,Left,CAM
+100324,https://example.com/player/100324,J. Diallo,Julian Diallo,25,1989-01-01,176,82,Spain,Arsenal,96,96,Right,CM
+100325,https://example.com/player/100325,J. Mensah,Julian Mensah,32,1990-02-02,179,84,England,Chelsea,66,71,Left,CDM
+100326,https://example.com/player/100326,J. Okafor,Julian Okafor,20,1991-03-03,182,86,Portugal,Manchester United,79,89,Right,CB
+100327,https://example.com/player/100327,J. Khan,Julian Khan,27,1992-04-04,185,88,Netherlands,Bayern Munich,92,92,Left,LB
+100328,https://example.com/player/100328,J. Murphy,Julian Murphy,34,1993-05-05,188,90,Italy,Borussia Dortmund,62,67,Right,RB
+100329,https://example.com/player/100329,J. Bennett,Julian Bennett,22,1994-06-06,191,92,Belgium,Paris Saint-Germain,75,85,Left,GK
+100330,https://example.com/player/100330,S. Silva,Samuel Silva,29,1995-07-07,194,94,Croatia,Juventus,88,88,Right,ST
+100331,https://example.com/player/100331,S. Santos,Samuel Santos,36,1996-08-08,166,96,Japan,Inter,58,63,Left,LW
+100332,https://example.com/player/100332,S. Garcia,Samuel Garcia,24,1997-09-09,169,59,South Korea,AC Milan,71,81,Right,RW
+100333,https://example.com/player/100333,S. Lopez,Samuel Lopez,31,1998-10-10,172,61,Nigeria,Atletico Madrid,84,84,Left,CAM
+100334,https://example.com/player/100334,S. Martin,Samuel Martin,19,1999-11-11,175,63,Senegal,Ajax,97,99,Right,CM
+100335,https://example.com/player/100335,S. Brown,Samuel Brown,26,2000-12-12,178,65,Ghana,Benfica,67,77,Left,CDM
+100336,https://example.com/player/100336,S. Wilson,Samuel Wilson,33,2001-01-13,181,67,Mexico,Porto,80,80,Right,CB
+100337,https://example.com/player/100337,S. Anderson,Samuel Anderson,21,2002-02-14,184,69,USA,Tottenham Hotspur,93,98,Left,LB
+100338,https://example.com/player/100338,S. Muller,Samuel Muller,28,2003-03-15,187,71,Canada,Napoli,63,73,Right,RB
+100339,https://example.com/player/100339,S. Schmidt,Samuel Schmidt,35,2004-04-16,190,73,Australia,RB Leipzig,76,76,Left,GK
+100340,https://example.com/player/100340,S. Rossi,Samuel Rossi,23,1985-05-17,193,75,Brazil,FC Barcelona,89,94,Right,ST
+100341,https://example.com/player/100341,S. Costa,Samuel Costa,30,1986-06-18,165,77,Argentina,Real Madrid,59,69,Left,LW
+100342,https://example.com/player/100342,S. Fernandez,Samuel Fernandez,18,1987-07-19,168,79,France,Manchester City,72,72,Right,RW
+100343,https://example.com/player/100343,S. Gonzalez,Samuel Gonzalez,25,1988-08-20,171,81,Germany,Liverpool,85,90,Left,CAM
+100344,https://example.com/player/100344,S. Moreau,Samuel Moreau,32,1989-09-21,174,83,Spain,Arsenal,55,65,Right,CM
+100345,https://example.com/player/100345,S. Dubois,Samuel Dubois,20,1990-10-22,177,85,England,Chelsea,68,68,Left,CDM
+100346,https://example.com/player/100346,S. Kovac,Samuel Kovac,27,1991-11-23,180,87,Portugal,Manchester United,81,86,Right,CB
+100347,https://example.com/player/100347,S. Petrov,Samuel Petrov,34,1992-12-24,183,89,Netherlands,Bayern Munich,94,99,Left,LB
+100348,https://example.com/player/100348,S. Nielsen,Samuel Nielsen,22,1993-01-25,186,91,Italy,Borussia Dortmund,64,64,Right,RB
+100349,https://example.com/player/100349,S. Andersson,Samuel Andersson,29,1994-02-26,189,93,Belgium,Paris Saint-Germain,77,82,Left,GK
+100350,https://example.com/player/100350,S. Popescu,Samuel Popescu,36,1995-03-27,192,95,Croatia,Juventus,90,99,Right,ST
+100351,https://example.com/player/100351,S. Novak,Samuel Novak,24,1996-04-01,195,58,Japan,Inter,60,60,Left,LW
+100352,https://example.com/player/100352,S. Kim,Samuel Kim,31,1997-05-02,167,60,South Korea,AC Milan,73,78,Right,RW
+100353,https://example.com/player/100353,S. Tanaka,Samuel Tanaka,19,1998-06-03,170,62,Nigeria,Atletico Madrid,86,96,Left,CAM
+100354,https://example.com/player/100354,S. Diallo,Samuel Diallo,26,1999-07-04,173,64,Senegal,Ajax,56,56,Right,CM
+100355,https://example.com/player/100355,S. Mensah,Samuel Mensah,33,2000-08-05,176,66,Ghana,Benfica,69,74,Left,CDM
+100356,https://example.com/player/100356,S. Okafor,Samuel Okafor,21,2001-09-06,179,68,Mexico,Porto,82,92,Right,CB
+100357,https://example.com/player/100357,S. Khan,Samuel Khan,28,2002-10-07,182,70,USA,Tottenham Hotspur,95,95,Left,LB
+100358,https://example.com/player/100358,S. Murphy,Samuel Murphy,35,2003-11-08,185,72,Canada,Napoli,65,70,Right,RB
+100359,https://example.com/player/100359,S. Bennett,Samuel Bennett,23,2004-12-09,188,74,Australia,RB Leipzig,78,88,Left,GK
+100360,https://example.com/player/100360,D. Silva,David Silva,30,1985-01-10,191,76,Brazil,FC Barcelona,91,91,Right,ST
+100361,https://example.com/player/100361,D. Santos,David Santos,18,1986-02-11,194,78,Argentina,Real Madrid,61,66,Left,LW
+100362,https://example.com/player/100362,D. Garcia,David Garcia,25,1987-03-12,166,80,France,Manchester City,74,84,Right,RW
+100363,https://example.com/player/100363,D. Lopez,David Lopez,32,1988-04-13,169,82,Germany,Liverpool,87,87,Left,CAM
+100364,https://example.com/player/100364,D. Martin,David Martin,20,1989-05-14,172,84,Spain,Arsenal,57,62,Right,CM
+100365,https://example.com/player/100365,D. Brown,David Brown,27,1990-06-15,175,86,England,Chelsea,70,80,Left,CDM
+100366,https://example.com/player/100366,D. Wilson,David Wilson,34,1991-07-16,178,88,Portugal,Manchester United,83,83,Right,CB
+100367,https://example.com/player/100367,D. Anderson,David Anderson,22,1992-08-17,181,90,Netherlands,Bayern Munich,96,99,Left,LB
+100368,https://example.com/player/100368,D. Muller,David Muller,29,1993-09-18,184,92,Italy,Borussia Dortmund,66,76,Right,RB
+100369,https://example.com/player/100369,D. Schmidt,David Schmidt,36,1994-10-19,187,94,Belgium,Paris Saint-Germain,79,79,Left,GK
+100370,https://example.com/player/100370,D. Rossi,David Rossi,24,1995-11-20,190,96,Croatia,Juventus,92,97,Right,ST
+100371,https://example.com/player/100371,D. Costa,David Costa,31,1996-12-21,193,59,Japan,Inter,62,72,Left,LW
+100372,https://example.com/player/100372,D. Fernandez,David Fernandez,19,1997-01-22,165,61,South Korea,AC Milan,75,75,Right,RW
+100373,https://example.com/player/100373,D. Gonzalez,David Gonzalez,26,1998-02-23,168,63,Nigeria,Atletico Madrid,88,93,Left,CAM
+100374,https://example.com/player/100374,D. Moreau,David Moreau,33,1999-03-24,171,65,Senegal,Ajax,58,68,Right,CM
+100375,https://example.com/player/100375,D. Dubois,David Dubois,21,2000-04-25,174,67,Ghana,Benfica,71,71,Left,CDM
+100376,https://example.com/player/100376,D. Kovac,David Kovac,28,2001-05-26,177,69,Mexico,Porto,84,89,Right,CB
+100377,https://example.com/player/100377,D. Petrov,David Petrov,35,2002-06-27,180,71,USA,Tottenham Hotspur,97,99,Left,LB
+100378,https://example.com/player/100378,D. Nielsen,David Nielsen,23,2003-07-01,183,73,Canada,Napoli,67,67,Right,RB
+100379,https://example.com/player/100379,D. Andersson,David Andersson,30,2004-08-02,186,75,Australia,RB Leipzig,80,85,Left,GK
+100380,https://example.com/player/100380,D. Popescu,David Popescu,18,1985-09-03,189,77,Brazil,FC Barcelona,93,99,Right,ST
+100381,https://example.com/player/100381,D. Novak,David Novak,25,1986-10-04,192,79,Argentina,Real Madrid,63,63,Left,LW
+100382,https://example.com/player/100382,D. Kim,David Kim,32,1987-11-05,195,81,France,Manchester City,76,81,Right,RW
+100383,https://example.com/player/100383,D. Tanaka,David Tanaka,20,1988-12-06,167,83,Germany,Liverpool,89,99,Left,CAM
+100384,https://example.com/player/100384,D. Diallo,David Diallo,27,1989-01-07,170,85,Spain,Arsenal,59,59,Right,CM
+100385,https://example.com/player/100385,D. Mensah,David Mensah,34,1990-02-08,173,87,England,Chelsea,72,77,Left,CDM
+100386,https://example.com/player/100386,D. Okafor,David Okafor,22,1991-03-09,176,89,Portugal,Manchester United,85,95,Right,CB
+100387,https://example.com/player/100387,D. Khan,David Khan,29,1992-04-10,179,91,Netherlands,Bayern Munich,55,55,Left,LB
+100388,https://example.com/player/100388,D. Murphy,David Murphy,36,1993-05-11,182,93,Italy,Borussia Dortmund,68,73,Right,RB
+100389,https://example.com/player/100389,D. Bennett,David Bennett,24,1994-06-12,185,95,Belgium,Paris Saint-Germain,81,91,Left,GK
+100390,https://example.com/player/100390,O. Silva,Oliver Silva,31,1995-07-13,188,58,Croatia,Juventus,94,94,Right,ST
+100391,https://example.com/player/100391,O. Santos,Oliver Santos,19,1996-08-14,191,60,Japan,Inter,64,69,Left,LW
+100392,https://example.com/player/100392,O. Garcia,Oliver Garcia,26,1997-09-15,194,62,South Korea,AC Milan,77,87,Right,RW
+100393,https://example.com/player/100393,O. Lopez,Oliver Lopez,33,1998-10-16,166,64,Nigeria,Atletico Madrid,90,90,Left,CAM
+100394,https://example.com/player/100394,O. Martin,Oliver Martin,21,1999-11-17,169,66,Senegal,Ajax,60,65,Right,CM
+100395,https://example.com/player/100395,O. Brown,Oliver Brown,28,2000-12-18,172,68,Ghana,Benfica,73,83,Left,CDM
+100396,https://example.com/player/100396,O. Wilson,Oliver Wilson,35,2001-01-19,175,70,Mexico,Porto,86,86,Right,CB
+100397,https://example.com/player/100397,O. Anderson,Oliver Anderson,23,2002-02-20,178,72,USA,Tottenham Hotspur,56,61,Left,LB
+100398,https://example.com/player/100398,O. Muller,Oliver Muller,30,2003-03-21,181,74,Canada,Napoli,69,79,Right,RB
+100399,https://example.com/player/100399,O. Schmidt,Oliver Schmidt,18,2004-04-22,184,76,Australia,RB Leipzig,82,82,Left,GK
